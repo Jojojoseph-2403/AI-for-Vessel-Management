@@ -67,25 +67,6 @@ Python Project: Python | Google Colab | Pandas & NumPy | Plotly | Excel
 Dify Project: Dify | Gemini | Python Code Nodes | HTTP Request | 
 Excel
 
-Excel Vessel Dataset
-        |
-        v
-Six Vessel Management Modules
-        |
-        v
-Operational Analysis & Risk Assessment
-        |
-        +----------------------+
-        |                      |
-        v                      v
- Python Analytics       Dify + Gemini
-        |                      |
-        v                      v
-        Executive Summary & Detailed Report
-                       |
-                       v
-              Management Decision Support
-
 ⚠️ Project Scope
 
 This is a decision-support prototype using Excel-based data, including synthetic demonstration records. Live vessel data, real-time classification verification and external system integrations require authorised connections. AI-generated recommendations and compliance findings require human review.
