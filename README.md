@@ -64,6 +64,8 @@ Detailed Fleet Operations Report: Module-wise calculations, vessel-level observa
 🛠️ Technology Stack
 
 Python Project: Python | Google Colab | Pandas & NumPy | Plotly | Excel
+
+
 Dify Project: Dify | Gemini | Python Code Nodes | HTTP Request | 
 Excel
 
